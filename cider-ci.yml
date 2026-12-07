@@ -20,7 +20,7 @@ jobs:
             include_match: ^.*$
 
         traits:
-          asdf: true
+          mise: true
           zhdk-leihs-deploy: true
 
       tasks:
